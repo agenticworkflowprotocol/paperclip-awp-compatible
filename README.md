@@ -1,3 +1,11 @@
+> **Paperclip with AWP workflows.** This fork of [paperclipai/paperclip](https://github.com/paperclipai/paperclip)
+> adds one plugin: [`packages/plugins/plugin-awp`](packages/plugins/plugin-awp/README.md). It imports an
+> [Agentic Workflow Protocol](https://agenticworkflowprotocol.org) (AWP) manifest as an issue tree (one issue per
+> step, blockers from `dependsOn`, assignees from the AWP agents) and exports an issue tree as an AWP manifest.
+> The plugin does not enforce AWP budgets, permissions or policies, and Paperclip has no executor for AWP tool
+> steps without a model; the plugin README lists the limits. Everything else is upstream Paperclip. The branch
+> `awp` is upstream `master` plus the plugin; `feat/plugin-awp` is the branch of the upstream pull request.
+
 <p align="center">
   <img src="doc/assets/banner.jpg" alt="Paperclip is the app people use to manage AI agents for work." width="720" />
 </p>

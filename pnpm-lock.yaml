@@ -793,6 +793,49 @@ importers:
         specifier: ^5.0.3
         version: 5.0.3(@opentelemetry/api@1.9.1)(@types/node@24.13.3)(jsdom@30.0.1(@noble/hashes@2.5.1))(vite@8.4.4(@types/node@24.13.3)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
 
+  packages/plugins/plugin-awp:
+    dependencies:
+      '@agenticworkflowprotocol/validator':
+        specifier: 1.0.0
+        version: 1.0.0
+      '@paperclipai/plugin-sdk':
+        specifier: workspace:*
+        version: link:../sdk
+      yaml:
+        specifier: ^2.9.1
+        version: 2.9.1
+    devDependencies:
+      '@paperclipai/shared':
+        specifier: workspace:*
+        version: link:../../shared
+      '@rollup/plugin-node-resolve':
+        specifier: ^16.0.1
+        version: 16.0.3(rollup@4.63.1)
+      '@rollup/plugin-typescript':
+        specifier: ^12.1.2
+        version: 12.3.0(rollup@4.63.1)(tslib@2.9.1)(typescript@7.0.2)
+      '@types/node':
+        specifier: ^24.0.0
+        version: 24.13.3
+      '@types/react':
+        specifier: ^19.2.18
+        version: 19.2.18
+      esbuild:
+        specifier: ^0.28.2
+        version: 0.28.2
+      rollup:
+        specifier: '>=4.59.0'
+        version: 4.63.1
+      tslib:
+        specifier: ^2.8.1
+        version: 2.9.1
+      typescript:
+        specifier: ^7.0.2
+        version: 7.0.2
+      vitest:
+        specifier: ^5.0.3
+        version: 5.0.3(@opentelemetry/api@1.9.1)(@types/node@24.13.3)(jsdom@30.0.1(@noble/hashes@2.5.1))(vite@8.4.4(@types/node@24.13.3)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
+
   packages/plugins/plugin-llm-wiki:
     devDependencies:
       '@paperclipai/plugin-sdk':
@@ -1504,6 +1547,11 @@ packages:
     resolution: {integrity: sha512-saCOTPYBK1iqWqJFAYHXbg3+zCoFXyZZFoqQAwdTWkbrZZPpAETr80QOnYr2l+dzPwL0jpNhn3eDY8MoEIDbUA==}
     peerDependencies:
       zod: ^4.6.6
+
+  '@agenticworkflowprotocol/validator@1.0.0':
+    resolution: {integrity: sha512-xXQy76GWWyP0zTf2Krx2Iwp9y23KK7RpufQKJJtlQTW1pqKMA/2//wq8T+zpy5yVw69ux/ChndWZEsONz47mmw==}
+    engines: {node: '>=20'}
+    hasBin: true
 
   '@ai-sdk/amazon-bedrock@5.0.113':
     resolution: {integrity: sha512-1AEyfBYJJkYqFaNSCceDx3ZeZduyosfF6hxjCwON2rPYFLLFIrDr5qo/XwBxeJN9uuKQomnL8SxJrShAc2P3lw==}
@@ -9404,6 +9452,11 @@ snapshots:
     dependencies:
       zod: 4.6.7
 
+  '@agenticworkflowprotocol/validator@1.0.0':
+    dependencies:
+      ajv: 8.20.0
+      yaml: 2.9.1
+
   '@ai-sdk/amazon-bedrock@5.0.113(zod@4.6.7)':
     dependencies:
       '@ai-sdk/anthropic': 4.0.78(zod@4.6.7)
@@ -9629,7 +9682,7 @@ snapshots:
       '@smithy/fetch-http-handler': 5.8.1
       '@smithy/node-http-handler': 4.14.2
       '@smithy/types': 4.20.0
-      tslib: 2.8.1
+      tslib: 2.9.1
 
   '@aws-sdk/client-sts@3.1171.0':
     dependencies:
@@ -9641,7 +9694,7 @@ snapshots:
       '@smithy/fetch-http-handler': 5.8.1
       '@smithy/node-http-handler': 4.14.2
       '@smithy/types': 4.20.0
-      tslib: 2.8.1
+      tslib: 2.9.1
 
   '@aws-sdk/core@3.981.0':
     dependencies:
@@ -9763,7 +9816,7 @@ snapshots:
       '@smithy/core': 3.41.0
       '@smithy/credential-provider-imds': 4.5.2
       '@smithy/types': 4.20.0
-      tslib: 2.8.1
+      tslib: 2.9.1
 
   '@aws-sdk/credential-provider-node@3.973.2':
     dependencies:
@@ -10506,7 +10559,7 @@ snapshots:
       '@types/ws': 8.18.2
       '@vladfrangu/async_event_emitter': 2.4.7
       discord-api-types: 0.38.55
-      tslib: 2.8.1
+      tslib: 2.9.1
       ws: 8.23.1
     transitivePeerDependencies:
       - bufferutil
@@ -10523,19 +10576,19 @@ snapshots:
       '@dnd-kit/utilities': 3.2.2(react@19.2.8)
       react: 19.2.8
       react-dom: 19.2.8(react@19.2.8)
-      tslib: 2.8.1
+      tslib: 2.9.1
 
   '@dnd-kit/sortable@10.0.0(@dnd-kit/core@6.3.1(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(react@19.2.8)':
     dependencies:
       '@dnd-kit/core': 6.3.1(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
       '@dnd-kit/utilities': 3.2.2(react@19.2.8)
       react: 19.2.8
-      tslib: 2.8.1
+      tslib: 2.9.1
 
   '@dnd-kit/utilities@3.2.2(react@19.2.8)':
     dependencies:
       react: 19.2.8
-      tslib: 2.8.1
+      tslib: 2.9.1
 
   '@drizzle-team/brocli@0.10.2': {}
 
@@ -13047,6 +13100,15 @@ snapshots:
       rollup: 4.63.1
       tslib: 2.8.1
 
+  '@rollup/plugin-typescript@12.3.0(rollup@4.63.1)(tslib@2.9.1)(typescript@7.0.2)':
+    dependencies:
+      '@rollup/pluginutils': 5.3.0(rollup@4.63.1)
+      resolve: 1.22.11
+      typescript: 7.0.2
+    optionalDependencies:
+      rollup: 4.63.1
+      tslib: 2.9.1
+
   '@rollup/pluginutils@5.3.0(rollup@4.63.1)':
     dependencies:
       '@types/estree': 1.0.9
@@ -13225,7 +13287,7 @@ snapshots:
   '@smithy/core@3.41.0':
     dependencies:
       '@smithy/types': 4.20.0
-      tslib: 2.8.1
+      tslib: 2.9.1
 
   '@smithy/core@3.43.3':
     dependencies:
@@ -13275,7 +13337,7 @@ snapshots:
 
   '@smithy/types@4.20.0':
     dependencies:
-      tslib: 2.8.1
+      tslib: 2.9.1
 
   '@smithy/types@4.21.0':
     dependencies:
@@ -13289,7 +13351,7 @@ snapshots:
   '@spekoai/client@0.0.13':
     dependencies:
       livekit-client: 2.22.4
-      tslib: 2.8.1
+      tslib: 2.9.1
     transitivePeerDependencies:
       - '@types/dom-mediacapture-record'
 
@@ -15209,7 +15271,7 @@ snapshots:
 
   is-core-module@2.16.1:
     dependencies:
-      hasown: 2.0.2
+      hasown: 2.0.4
 
   is-decimal@2.0.1: {}
 
